@@ -3,19 +3,10 @@ Welcome to the QUAMBO wiki!
 =REFERENCE=
 QUasi-Atomic Minimal Basis Orbitals (QUAMBO) method exactly down-folds the occupied and unoccupied low energy bands into a minimal local orbital representations. The QUAMBOs are centered at atoms, well localized, and have maximal similarity with the free atomic orbitals. Based on the minimal tight-binding representation of electronic structure, many charge and bonding analyses and electronic transport can be studied. See reference: 
 
- * Chan, T.-L.; *Yao, Y. X.*; Wang, C. Z.; Lu, W. C.; Li, J.; Qian, X. F.; Yip, S.; Ho, K. M. Highly Localized Quasiatomic Minimal Basis Orbitals for Mo from Ab Initio Calculations. Phys. Rev. B 2007, 76, 205119.
-
-
- * Qian, X.; Li, J.; Qi, L.; Wang, C. Z.; Chan, T. -L.; *Yao, Y. X.*; Ho, K. M.; Yip, S. Quasiatomic Orbitals for Ab Initio Tight-Binding Analysis. PHYSICAL REVIEW B 2008, 78.
-
-
- * *Yao, Y. X.*; Wang, C. Z.; Zhang, G. P.; Ji, M.; Ho, K.M. A First-Principles Divide-and-Conquer Approach for Electronic Structure of Large Systems and Its Application to Graphene Nanoribbons. JOURNAL OF PHYSICS-CONDENSED MATTER 2009, 21.
-
-
- * *Yao, Y. X.*; Wang, C. Z.; Ho, K. M. Chemical Bonding Analysis for Solid-State Systems Using Intrinsic Oriented Quasiatomic Minimal-Basis-Set Orbitals. Phys. Rev. B 2010, 81, 235119.
-
- * Liu, X.; Wang, C. Z.; *Yao, Y. X.*; Lu, W. C.; Hupalo, M.; Tringides, M. C.; Ho, K. M. Bonding and Charge Transfer by Metal Adatom Adsorption on Graphene. Phys. Rev. B 2011, 83, 235411.
-
- * Fang, X. W.; Zhang, G. P.; *Yao, Y. X.*; Wang, C. Z.; Ding, Z. J.; Ho, K. M. Electronic Transport in Large Systems through a QUAMBO-NEGF Approach: Application to Atomic Carbon Chains. Physics Letters A 2011, 375, 3710–3715.
-
- * Gu, X.; Chen, G.; Ji, M.; *Yao, Y. X.*; Gong, X. Superatomic Orbitals in Sixteen-Coordinate M@Li16 Bonded by Metallic Bonds. Nanoscale 2012.
+* Chan, T.-L.; *Yao, Y. X.*; Wang, C. Z.; Lu, W. C.; Li, J.; Qian, X. F.; Yip, S.; Ho, K. M. Highly Localized Quasiatomic Minimal Basis Orbitals for Mo from Ab Initio Calculations. Phys. Rev. B 2007, 76, 205119.
+* Qian, X.; Li, J.; Qi, L.; Wang, C. Z.; Chan, T. -L.; *Yao, Y. X.*; Ho, K. M.; Yip, S. Quasiatomic Orbitals for Ab Initio Tight-Binding Analysis. PHYSICAL REVIEW B 2008, 78.
+* *Yao, Y. X.*; Wang, C. Z.; Zhang, G. P.; Ji, M.; Ho, K.M. A First-Principles Divide-and-Conquer Approach for Electronic Structure of Large Systems and Its Application to Graphene Nanoribbons. JOURNAL OF PHYSICS-CONDENSED MATTER 2009, 21.
+* *Yao, Y. X.*; Wang, C. Z.; Ho, K. M. Chemical Bonding Analysis for Solid-State Systems Using Intrinsic Oriented Quasiatomic Minimal-Basis-Set Orbitals. Phys. Rev. B 2010, 81, 235119.
+* Liu, X.; Wang, C. Z.; *Yao, Y. X.*; Lu, W. C.; Hupalo, M.; Tringides, M. C.; Ho, K. M. Bonding and Charge Transfer by Metal Adatom Adsorption on Graphene. Phys. Rev. B 2011, 83, 235411.
+* Fang, X. W.; Zhang, G. P.; *Yao, Y. X.*; Wang, C. Z.; Ding, Z. J.; Ho, K. M. Electronic Transport in Large Systems through a QUAMBO-NEGF Approach: Application to Atomic Carbon Chains. Physics Letters A 2011, 375, 3710–3715.
+* Gu, X.; Chen, G.; Ji, M.; *Yao, Y. X.*; Gong, X. Superatomic Orbitals in Sixteen-Coordinate M@Li16 Bonded by Metallic Bonds. Nanoscale 2012.
